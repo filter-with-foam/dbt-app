@@ -100,6 +100,10 @@ def main():
     # Sending only to the configured private user. No dynamic recipients.
     telegram_call(token, "sendMessage", {"chat_id": int(chat_id), **payload})
     print("Telegram reminder sent.")
+    archive_id = os.getenv("DBT_HANDOUTS_FILE_ID", "").strip()
+    if archive_id:
+        from handouts import send_handouts
+        send_handouts(token, int(chat_id), archive_id, item["id"])
 
 if __name__ == "__main__":
     try:

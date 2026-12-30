@@ -9,7 +9,7 @@ permissions:
 jobs:
   remind:
     runs-on: ubuntu-latest
-    timeout-minutes: 3
+    timeout-minutes: 5
     steps:
       # The original repository has an unconfigured gitlink (aesthetic-themes).
       # Retrieve the exact revision without trying to initialize submodules.
@@ -25,6 +25,7 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           DBT_APP_URL: ${{ vars.DBT_APP_URL }}
           DBT_MATERIALS_URL: ${{ secrets.DBT_MATERIALS_URL }}
+          DBT_HANDOUTS_FILE_ID: ${{ secrets.DBT_HANDOUTS_FILE_ID }}
           DBT_LANGUAGE: ${{ vars.DBT_LANGUAGE }}
         run: |
           if [ -z "$TELEGRAM_BOT_TOKEN" ] || [ -z "$TELEGRAM_CHAT_ID" ]; then
