@@ -1,0 +1,531 @@
+{
+  "1": [
+    {
+      "title": {
+        "ru": "Мудрый разум: объяснение и упражнение",
+        "en": "Wise Mind: exercise and worksheet"
+      },
+      "language": "en",
+      "provider": "DialecticalBehaviorTherapy.com",
+      "url": "https://dialecticalbehaviortherapy.com/mindfulness/wise-mind/"
+    },
+    {
+      "title": {
+        "ru": "Краткий справочник навыков ДБТ",
+        "en": "DBT skills overview"
+      },
+      "provider": "Portland DBT Institute",
+      "url": "https://www.pdbti.org/wp-content/uploads/2024/04/DBT_Cheat_Sheet_PDBTI.pdf",
+      "language": "en"
+    }
+  ],
+  "2": [
+    {
+      "title": {
+        "ru": "Навыки «ЧТО»",
+        "en": "WHAT skills"
+      },
+      "provider": "DBT Tools",
+      "url": "https://dbt.tools/mindfulness/what.php",
+      "language": "en"
+    },
+    {
+      "title": {
+        "ru": "Наблюдение: упражнение",
+        "en": "Observing practice"
+      },
+      "language": "en",
+      "provider": "DialecticalBehaviorTherapy.com",
+      "url": "https://dialecticalbehaviortherapy.com/mindfulness/observing/"
+    }
+  ],
+  "3": [
+    {
+      "title": {
+        "ru": "Отпускаем оценочные суждения",
+        "en": "Letting go of judgments"
+      },
+      "language": "en",
+      "provider": "DialecticalBehaviorTherapy.com",
+      "url": "https://dialecticalbehaviortherapy.com/mindfulness/letting-go/"
+    },
+    {
+      "title": {
+        "ru": "Замечаем негативные оценки",
+        "en": "Negative judgments"
+      },
+      "language": "en",
+      "provider": "DialecticalBehaviorTherapy.com",
+      "url": "https://dialecticalbehaviortherapy.com/mindfulness/mindfulness-of-negative-judgments/"
+    }
+  ],
+  "4": [
+    {
+      "title": {
+        "ru": "Одно дело за раз",
+        "en": "One thing at a time"
+      },
+      "language": "ru",
+      "provider": "Лена Фоер",
+      "url": "https://lenafoer.com/dbt_skills_ru/one_thing_at_a_time_ru/"
+    },
+    {
+      "title": {
+        "ru": "Рабочий лист «КАК»",
+        "en": "HOW skills worksheet"
+      },
+      "provider": "DBT Tools",
+      "url": "https://dbt.tools/_files/resources/homework/mindfulness_how.pdf?v=1.1",
+      "language": "en"
+    }
+  ],
+  "5": [
+    {
+      "title": {
+        "ru": "Замечаем и обозначаем мысли",
+        "en": "Mental noting"
+      },
+      "language": "en",
+      "provider": "DialecticalBehaviorTherapy.com",
+      "url": "https://dialecticalbehaviortherapy.com/mindfulness/mental-noting/"
+    },
+    {
+      "title": {
+        "ru": "Внутренние и внешние события",
+        "en": "Internal vs. external events"
+      },
+      "language": "en",
+      "provider": "DialecticalBehaviorTherapy.com",
+      "url": "https://dialecticalbehaviortherapy.com/mindfulness/internal-vs-external-events/"
+    }
+  ],
+  "6": [
+    {
+      "title": {
+        "ru": "СТОП: пошаговая инструкция",
+        "en": "STOP skill"
+      },
+      "language": "ru",
+      "provider": "Лена Фоер",
+      "url": "https://lenafoer.com/dbt_skills_ru/stop_ru/"
+    },
+    {
+      "title": {
+        "ru": "СТОП: план практики",
+        "en": "STOP skill"
+      },
+      "language": "en",
+      "provider": "DBT Tools",
+      "url": "https://dbt.tools/emotional_regulation/stop.php"
+    }
+  ],
+  "7": [
+    {
+      "title": {
+        "ru": "За и против",
+        "en": "Pros and cons"
+      },
+      "language": "ru",
+      "provider": "Лена Фоер",
+      "url": "https://lenafoer.com/dbt_skills_ru/pros_cons_ru/"
+    },
+    {
+      "title": {
+        "ru": "Анализ плюсов и минусов",
+        "en": "Cost-benefit analysis"
+      },
+      "language": "en",
+      "provider": "DialecticalBehaviorTherapy.com",
+      "url": "https://dialecticalbehaviortherapy.com/distress-tolerance/cost-benefit-analysis/"
+    }
+  ],
+  "8": [
+    {
+      "title": {
+        "ru": "Заземление 5–4–3–2–1",
+        "en": "Grounding 5–4–3–2–1"
+      },
+      "language": "ru",
+      "provider": "Лена Фоер",
+      "url": "https://lenafoer.com/dbt_skills_ru/54321_ru/"
+    },
+    {
+      "title": {
+        "ru": "Заземление через органы чувств",
+        "en": "Grounding"
+      },
+      "language": "en",
+      "provider": "DialecticalBehaviorTherapy.com",
+      "url": "https://dialecticalbehaviortherapy.com/distress-tolerance/grounding/"
+    }
+  ],
+  "9": [
+    {
+      "title": {
+        "ru": "Самоуспокоение через органы чувств",
+        "en": "Sensory self-soothing"
+      },
+      "language": "ru",
+      "provider": "Лена Фоер",
+      "url": "https://lenafoer.com/dbt_skills_ru/sensory_soothing/"
+    },
+    {
+      "title": {
+        "ru": "Отвлечение ACCEPTS",
+        "en": "ACCEPTS"
+      },
+      "language": "en",
+      "provider": "DialecticalBehaviorTherapy.com",
+      "url": "https://dialecticalbehaviortherapy.com/distress-tolerance/accepts/"
+    }
+  ],
+  "10": [
+    {
+      "title": {
+        "ru": "Улучшение момента: короткий отпуск",
+        "en": "IMPROVE: brief vacation"
+      },
+      "language": "ru",
+      "provider": "Лена Фоер",
+      "url": "https://lenafoer.com/dbt_skills_ru/brief_vac_ru/"
+    },
+    {
+      "title": {
+        "ru": "Все компоненты IMPROVE",
+        "en": "IMPROVE skill"
+      },
+      "language": "en",
+      "provider": "DBT Tools",
+      "url": "https://dbt.tools/distress_tolerance/improve.php"
+    }
+  ],
+  "11": [
+    {
+      "title": {
+        "ru": "Радикальное принятие",
+        "en": "Radical acceptance"
+      },
+      "language": "ru",
+      "provider": "Лена Фоер",
+      "url": "https://lenafoer.com/dbt_skills_ru/rad_accept_ru/"
+    },
+    {
+      "title": {
+        "ru": "Радикальное принятие: упражнение",
+        "en": "Radical acceptance worksheet"
+      },
+      "language": "en",
+      "provider": "DialecticalBehaviorTherapy.com",
+      "url": "https://dialecticalbehaviortherapy.com/distress-tolerance/radical-acceptance/"
+    }
+  ],
+  "12": [
+    {
+      "title": {
+        "ru": "Готовность",
+        "en": "Willingness"
+      },
+      "language": "ru",
+      "provider": "Лена Фоер",
+      "url": "https://lenafoer.com/dbt_skills_ru/willingness/"
+    },
+    {
+      "title": {
+        "ru": "Полуулыбка и ладони готовности",
+        "en": "Half-smile and willing hands"
+      },
+      "language": "ru",
+      "provider": "Лена Фоер",
+      "url": "https://lenafoer.com/dbt_skills_ru/halfsmile_ru/"
+    },
+    {
+      "title": {
+        "ru": "Готовность и упрямство",
+        "en": "Willingness vs. willfulness"
+      },
+      "language": "en",
+      "provider": "DialecticalBehaviorTherapy.com",
+      "url": "https://dialecticalbehaviortherapy.com/distress-tolerance/willingness-vs-willfulness/"
+    }
+  ],
+  "13": [
+    {
+      "title": {
+        "ru": "Осознанность к мыслям",
+        "en": "Mindfulness of thoughts"
+      },
+      "language": "ru",
+      "provider": "Лена Фоер",
+      "url": "https://lenafoer.com/dbt_skills_ru/awareness_of_thoughts_ru/"
+    },
+    {
+      "title": {
+        "ru": "Дистанцирование от мыслей",
+        "en": "Thought defusion"
+      },
+      "language": "en",
+      "provider": "DialecticalBehaviorTherapy.com",
+      "url": "https://dialecticalbehaviortherapy.com/mindfulness/thought-defusion/"
+    }
+  ],
+  "14": [
+    {
+      "title": {
+        "ru": "Распознавание эмоций",
+        "en": "Recognizing emotions"
+      },
+      "language": "en",
+      "provider": "DialecticalBehaviorTherapy.com",
+      "url": "https://dialecticalbehaviortherapy.com/emotion-regulation/recognizing-your-emotions/"
+    },
+    {
+      "title": {
+        "ru": "Мифы об эмоциях",
+        "en": "Myths about emotions"
+      },
+      "language": "en",
+      "provider": "DialecticalBehaviorTherapy.com",
+      "url": "https://dialecticalbehaviortherapy.com/emotion-regulation/myths-emotions/"
+    }
+  ],
+  "15": [
+    {
+      "title": {
+        "ru": "Рабочий лист «Проверка фактов»",
+        "en": "Check the facts worksheet"
+      },
+      "provider": "NHS Wales",
+      "url": "https://pthb.nhs.wales/services/powys-living-well-service/dbt-handouts/emotion-regulation-worksheet-5-check-the-facts-pdf/",
+      "language": "en"
+    },
+    {
+      "title": {
+        "ru": "Проверка фактов: вопросы для практики",
+        "en": "Check the facts"
+      },
+      "provider": "DBT Self Help",
+      "url": "https://dbtselfhelp.com/check-the-facts/",
+      "language": "en"
+    }
+  ],
+  "16": [
+    {
+      "title": {
+        "ru": "Противоположное действие",
+        "en": "Opposite Action"
+      },
+      "language": "en",
+      "provider": "DBT Tools",
+      "url": "https://dbt.tools/emotional_regulation/opposite-action.php"
+    },
+    {
+      "title": {
+        "ru": "Эмоциональные импульсы и альтернативные действия",
+        "en": "Balancing emotional urges"
+      },
+      "language": "en",
+      "provider": "DialecticalBehaviorTherapy.com",
+      "url": "https://dialecticalbehaviortherapy.com/emotion-regulation/balancing-emotional-urges/"
+    }
+  ],
+  "17": [
+    {
+      "title": {
+        "ru": "Действия в соответствии с ценностями",
+        "en": "Actions based on values"
+      },
+      "language": "en",
+      "provider": "DialecticalBehaviorTherapy.com",
+      "url": "https://dialecticalbehaviortherapy.com/distress-tolerance/actions-based-on-values/"
+    },
+    {
+      "title": {
+        "ru": "ABC PLEASE: накопление положительного опыта",
+        "en": "ABC PLEASE"
+      },
+      "language": "en",
+      "provider": "DialecticalBehaviorTherapy.com",
+      "url": "https://dialecticalbehaviortherapy.com/emotion-regulation/abc-please/"
+    }
+  ],
+  "18": [
+    {
+      "title": {
+        "ru": "Навык мастерства",
+        "en": "Build mastery"
+      },
+      "language": "en",
+      "provider": "DBT Tools",
+      "url": "https://dbt.tools/emotional_regulation/build-mastery.php"
+    },
+    {
+      "title": {
+        "ru": "ABC PLEASE: снижение уязвимости",
+        "en": "ABC PLEASE"
+      },
+      "language": "en",
+      "provider": "DBT Tools",
+      "url": "https://dbt.tools/emotional_regulation/abc-please.php"
+    }
+  ],
+  "19": [
+    {
+      "title": {
+        "ru": "Подготовка к трудной ситуации: упражнение",
+        "en": "Coping ahead worksheet"
+      },
+      "language": "en",
+      "provider": "DialecticalBehaviorTherapy.com",
+      "url": "https://dialecticalbehaviortherapy.com/emotion-regulation/coping-ahead/"
+    },
+    {
+      "title": {
+        "ru": "Заблаговременная подготовка",
+        "en": "Cope ahead"
+      },
+      "language": "en",
+      "provider": "DBT Tools",
+      "url": "https://dbt.tools/emotional_regulation/cope-ahead.php"
+    }
+  ],
+  "20": [
+    {
+      "title": {
+        "ru": "Решение проблемы: рабочий лист",
+        "en": "Problem solving worksheet"
+      },
+      "language": "en",
+      "provider": "DialecticalBehaviorTherapy.com",
+      "url": "https://dialecticalbehaviortherapy.com/emotion-regulation/problem-solving/"
+    },
+    {
+      "title": {
+        "ru": "Последовательность решения проблемы",
+        "en": "Problem solving"
+      },
+      "language": "en",
+      "provider": "DBT Tools",
+      "url": "https://dbt.tools/distress_tolerance/problem-solving.php"
+    }
+  ],
+  "21": [
+    {
+      "title": {
+        "ru": "Осознанность к текущим эмоциям: раздатка",
+        "en": "Mindfulness of current emotions"
+      },
+      "provider": "University of Alaska Fairbanks",
+      "url": "https://www.uaf.edu/mentalhealth/dbt-group-handouts/ER%20HANDOUT%2022.pdf",
+      "language": "en"
+    },
+    {
+      "title": {
+        "ru": "Самовалидация эмоций",
+        "en": "Self-validation"
+      },
+      "language": "en",
+      "provider": "DialecticalBehaviorTherapy.com",
+      "url": "https://dialecticalbehaviortherapy.com/emotion-regulation/self-validation/"
+    }
+  ],
+  "22": [
+    {
+      "title": {
+        "ru": "DEAR MAN (ПОПРОСИ): формулируем просьбу",
+        "en": "DEAR MAN"
+      },
+      "language": "en",
+      "provider": "DialecticalBehaviorTherapy.com",
+      "url": "https://dialecticalbehaviortherapy.com/interpersonal-effectiveness/dear-man/"
+    },
+    {
+      "title": {
+        "ru": "DEAR MAN: пример и рабочий лист",
+        "en": "DEAR MAN practice"
+      },
+      "language": "en",
+      "provider": "DBT Tools",
+      "url": "https://dbt.tools/interpersonal_effectiveness/dear-man.php"
+    }
+  ],
+  "23": [
+    {
+      "title": {
+        "ru": "GIVE (ДРУГ): сохранение отношений",
+        "en": "GIVE"
+      },
+      "language": "en",
+      "provider": "DialecticalBehaviorTherapy.com",
+      "url": "https://dialecticalbehaviortherapy.com/interpersonal-effectiveness/give-skill/"
+    },
+    {
+      "title": {
+        "ru": "Слушание и валидация",
+        "en": "Listening and validation"
+      },
+      "language": "en",
+      "provider": "DialecticalBehaviorTherapy.com",
+      "url": "https://dialecticalbehaviortherapy.com/interpersonal-effectiveness/listening-and-validation/"
+    }
+  ],
+  "24": [
+    {
+      "title": {
+        "ru": "FAST (ЧЕСТЬ): самоуважение",
+        "en": "FAST"
+      },
+      "language": "en",
+      "provider": "DialecticalBehaviorTherapy.com",
+      "url": "https://dialecticalbehaviortherapy.com/interpersonal-effectiveness/fast-skill/"
+    },
+    {
+      "title": {
+        "ru": "Личные границы",
+        "en": "Interpersonal boundaries"
+      },
+      "language": "en",
+      "provider": "DialecticalBehaviorTherapy.com",
+      "url": "https://dialecticalbehaviortherapy.com/interpersonal-effectiveness/interpersonal-boundaries/"
+    }
+  ],
+  "25": [
+    {
+      "title": {
+        "ru": "Уверенное общение: упражнения",
+        "en": "Assertiveness workbook"
+      },
+      "provider": "Centre for Clinical Interventions",
+      "url": "https://www.cci.health.wa.gov.au/Resources/Looking-After-Yourself/Assertiveness",
+      "language": "en"
+    },
+    {
+      "title": {
+        "ru": "Ассертивность: упражнение",
+        "en": "Assertiveness skills"
+      },
+      "language": "en",
+      "provider": "DialecticalBehaviorTherapy.com",
+      "url": "https://dialecticalbehaviortherapy.com/interpersonal-effectiveness/skills-of-assertiveness/"
+    }
+  ],
+  "26": [
+    {
+      "title": {
+        "ru": "Осознанное слушание и валидация",
+        "en": "Mindful listening and validation"
+      },
+      "language": "en",
+      "provider": "DialecticalBehaviorTherapy.com",
+      "url": "https://dialecticalbehaviortherapy.com/interpersonal-effectiveness/listening-and-validation/"
+    },
+    {
+      "title": {
+        "ru": "Доверие в отношениях",
+        "en": "Trust in relationships"
+      },
+      "language": "en",
+      "provider": "DialecticalBehaviorTherapy.com",
+      "url": "https://dialecticalbehaviortherapy.com/interpersonal-effectiveness/trust-in-relationships/"
+    }
+  ]
+}
