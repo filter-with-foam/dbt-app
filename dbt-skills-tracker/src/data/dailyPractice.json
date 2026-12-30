@@ -1,0 +1,421 @@
+{
+  "cycleStart": "2026-12-31",
+  "items": [
+    {
+      "id": 1,
+      "title": {
+        "ru": "Мудрый разум",
+        "en": "Wise mind"
+      },
+      "practice": {
+        "ru": "Заметь, что говорит эмоциональный разум, и какие факты видит рациональный. Выбери шаг, учитывающий оба.",
+        "en": "Notice your feelings and the facts. Choose a step that takes both into account."
+      },
+      "lowEnergy": {
+        "ru": "Назови одну эмоцию и один факт.",
+        "en": "Name one feeling and one fact."
+      },
+      "source": "1. ПРЕЗЕНТАЦИЯ ОСО .pptx"
+    },
+    {
+      "id": 2,
+      "title": {
+        "ru": "Наблюдение, описание, участие",
+        "en": "Observe, describe, participate"
+      },
+      "practice": {
+        "ru": "Возьми привычный предмет. Заметь три его свойства без оценки, назови их и на минуту погрузись в действие.",
+        "en": "Notice three features of an everyday object without judging, describe them, then engage in one activity."
+      },
+      "lowEnergy": {
+        "ru": "Заметь один цвет или звук.",
+        "en": "Notice one color or sound."
+      },
+      "source": "практика ЧТО.docx"
+    },
+    {
+      "id": 3,
+      "title": {
+        "ru": "Безоценочность",
+        "en": "Nonjudgmentally"
+      },
+      "practice": {
+        "ru": "Вспомни одно оценочное суждение о себе и переформулируй его как наблюдаемое событие и чувство.",
+        "en": "Rephrase one judgment about yourself as an observable event and feeling."
+      },
+      "lowEnergy": {
+        "ru": "Замени один ярлык на факт.",
+        "en": "Replace one label with a fact."
+      },
+      "source": "Дневник безоценочности.docx"
+    },
+    {
+      "id": 4,
+      "title": {
+        "ru": "Однонаправленность и эффективность",
+        "en": "One-mindfully and effectively"
+      },
+      "practice": {
+        "ru": "Выбери одно небольшое действие и посвяти ему три минуты. Когда отвлечёшься, мягко верни внимание. Спроси, что сейчас работает.",
+        "en": "Give one small activity three minutes. Return gently when distracted; ask what works now."
+      },
+      "lowEnergy": {
+        "ru": "Сделай один осознанный шаг.",
+        "en": "Take one mindful step."
+      },
+      "source": "2.Навык _КАК_ .pptx"
+    },
+    {
+      "id": 5,
+      "title": {
+        "ru": "Препятствия осознанности",
+        "en": "Mindfulness obstacles"
+      },
+      "practice": {
+        "ru": "Заметь, что мешает быть здесь и сейчас: усталость, сомнения, беспокойство или желание изменить происходящее. Не спорь с собой; выбери посильную практику.",
+        "en": "Notice fatigue, doubt, worry, or the urge to change the moment. Choose a practice that feels manageable."
+      },
+      "lowEnergy": {
+        "ru": "Назови препятствие без оценки.",
+        "en": "Name the obstacle without judgment."
+      },
+      "source": "3.Сопротивление.docx"
+    },
+    {
+      "id": 6,
+      "title": {
+        "ru": "СТОП",
+        "en": "STOP"
+      },
+      "practice": {
+        "ru": "На безопасной бытовой ситуации: остановись, отступи на шаг, осмотрись и выбери осознанное действие вместо импульсивного.",
+        "en": "In a safe everyday situation: stop, take a step back, observe, and proceed mindfully."
+      },
+      "lowEnergy": {
+        "ru": "Сделай паузу перед ответом.",
+        "en": "Pause before replying."
+      },
+      "source": "РЛ_С2(практика навыка стоп).pdf"
+    },
+    {
+      "id": 7,
+      "title": {
+        "ru": "За и против",
+        "en": "Pros and cons"
+      },
+      "practice": {
+        "ru": "Выбери небольшой импульс. Запиши по одному плюсу и минусу действия по импульсу и отказа от него; учти последствия на завтра.",
+        "en": "Choose a small urge. List a pro and con of acting on it and of resisting it; consider tomorrow."
+      },
+      "lowEnergy": {
+        "ru": "Назови одно возможное последствие.",
+        "en": "Name one possible consequence."
+      },
+      "source": "РЛ_С3(за и против).pdf"
+    },
+    {
+      "id": 8,
+      "title": {
+        "ru": "ТРУД / заземление",
+        "en": "TIPP / grounding"
+      },
+      "practice": {
+        "ru": "Выбери комфортный способ снизить напряжение: расслабь плечи, почувствуй опору ног или спокойно выдохни. Не используй холод или нагрузку при противопоказаниях.",
+        "en": "Choose a comfortable way to ease tension: relax your shoulders, feel your feet supported, or breathe comfortably. Avoid cold or exercise if contraindicated."
+      },
+      "lowEnergy": {
+        "ru": "Устройся в более удобном месте.",
+        "en": "Move somewhere more comfortable."
+      },
+      "source": "5.Навыки ТРУД.pptx; Заземление.pdf"
+    },
+    {
+      "id": 9,
+      "title": {
+        "ru": "Отвлечение и самоуспокоение",
+        "en": "ACCEPTS and self-soothing"
+      },
+      "practice": {
+        "ru": "Выбери приятный или нейтральный стимул: комфортную текстуру, тишину, знакомый запах или спокойное занятие. Удели ему пять минут.",
+        "en": "Choose a pleasant or neutral sensory experience—texture, quiet, a familiar scent, or a calm activity—for five minutes."
+      },
+      "lowEnergy": {
+        "ru": "Уменьши один неприятный стимул.",
+        "en": "Reduce one uncomfortable stimulus."
+      },
+      "source": "Отвлечения_ACCPTS_ПЕРЕЖИТь_с_мудрым_разумом.pdf; _Самоуспокаивание_5_орг_чувств_IMPROVE.pdf"
+    },
+    {
+      "id": 10,
+      "title": {
+        "ru": "Улучшение момента",
+        "en": "IMPROVE"
+      },
+      "practice": {
+        "ru": "Подумай, как сделать текущую минуту немного легче: короткий перерыв, уютное место, поддерживающая фраза или одно маленькое дело.",
+        "en": "Make the next minute a little easier: a break, a cozy spot, a supportive phrase, or one small activity."
+      },
+      "lowEnergy": {
+        "ru": "Скажи себе одну поддерживающую фразу.",
+        "en": "Say one supportive phrase to yourself."
+      },
+      "source": "Улучшение момента (IMPROVE).pdf"
+    },
+    {
+      "id": 11,
+      "title": {
+        "ru": "Радикальное принятие",
+        "en": "Radical acceptance"
+      },
+      "practice": {
+        "ru": "Выбери факт, который сейчас нельзя изменить. Признай, что он существует, не требуя от себя одобрения. Отдельно назови то, на что ещё можешь повлиять.",
+        "en": "Acknowledge one fact you cannot change right now without requiring yourself to approve of it. Name something still within your influence."
+      },
+      "lowEnergy": {
+        "ru": "Назови факт: «Сейчас это так».",
+        "en": "Name the fact: “This is how it is right now.”"
+      },
+      "source": "Практика РП шаг за шагом.docx"
+    },
+    {
+      "id": 12,
+      "title": {
+        "ru": "Готовность",
+        "en": "Willingness"
+      },
+      "practice": {
+        "ru": "Заметь напряжение между желаемым и реальным. Выбери один посильный шаг; если комфортно, расслабь ладони. Не заставляй себя улыбаться.",
+        "en": "Notice the gap between what you want and what is happening. Choose one manageable step; relax your hands if comfortable."
+      },
+      "lowEnergy": {
+        "ru": "Позволь себе паузу без борьбы.",
+        "en": "Allow a pause without fighting it."
+      },
+      "source": "_(готовность).docx; практика легкой улыбки.docx"
+    },
+    {
+      "id": 13,
+      "title": {
+        "ru": "Осознанность к мыслям",
+        "en": "Mindfulness of thoughts"
+      },
+      "practice": {
+        "ru": "Когда появится повторяющаяся мысль, обозначь её: «У меня появилась мысль, что…». Заметь её и вернись к выбранному занятию, не пытаясь силой избавиться.",
+        "en": "When a recurring thought appears, label it: “I’m having the thought that…” Notice it and return to what you chose to do."
+      },
+      "lowEnergy": {
+        "ru": "Назови одну мысль мыслью.",
+        "en": "Label one thought as a thought."
+      },
+      "source": "Осознание текущих мыслей.docx; Тренинг_Снижение_когнитивной_уязвимости.docx"
+    },
+    {
+      "id": 14,
+      "title": {
+        "ru": "Эмоции и их функции",
+        "en": "Emotions and their functions"
+      },
+      "practice": {
+        "ru": "Выбери недавнюю эмоцию. Назови событие, эмоцию и побуждение к действию. Спроси, о какой потребности она может сообщать.",
+        "en": "Choose a recent emotion. Name the event, emotion, and urge; ask what need it might signal."
+      },
+      "lowEnergy": {
+        "ru": "Назови одну эмоцию или ощущение.",
+        "en": "Name one emotion or sensation."
+      },
+      "source": "1. БиоПсихоСоц модель.docx; 6. Мифы об эмоциях.jpg"
+    },
+    {
+      "id": 15,
+      "title": {
+        "ru": "Проверка фактов",
+        "en": "Check the facts"
+      },
+      "practice": {
+        "ru": "Возьми нейтральную или умеренно неприятную ситуацию. Отдели то, что наблюдала, от интерпретации. Запиши ещё одно возможное объяснение.",
+        "en": "Separate what you observed from your interpretation of a neutral or mildly upsetting event. Write another possible explanation."
+      },
+      "lowEnergy": {
+        "ru": "Назови один факт и одну гипотезу.",
+        "en": "Name one fact and one hypothesis."
+      },
+      "source": "DBT - 8 Раздаточные материалы - НЭР 8.pdf"
+    },
+    {
+      "id": 16,
+      "title": {
+        "ru": "Противоположное действие",
+        "en": "Opposite action"
+      },
+      "practice": {
+        "ru": "Выбери лёгкую эмоцию и проверь факты. Если побуждение не помогает и альтернативное действие безопасно, сделай маленький противоположный шаг. Не игнорируй опасность или сенсорную перегрузку.",
+        "en": "Check the facts of a mild emotion. If the urge is unhelpful and an alternative is safe, take a small opposite step. Do not ignore danger or sensory overload."
+      },
+      "lowEnergy": {
+        "ru": "Заметь побуждение, не действуя сразу.",
+        "en": "Notice the urge without acting immediately."
+      },
+      "source": "2. пошаговое выполнение.pdf; 4. раб лист 2.pdf"
+    },
+    {
+      "id": 17,
+      "title": {
+        "ru": "Позитивные эмоции и ценности",
+        "en": "Positive emotions and values"
+      },
+      "practice": {
+        "ru": "Запланируй одно приятное занятие на сегодня и один крошечный шаг к важной для тебя ценности.",
+        "en": "Plan one enjoyable activity today and one tiny step toward a value that matters to you."
+      },
+      "lowEnergy": {
+        "ru": "Выбери одно приятное занятие.",
+        "en": "Choose one enjoyable activity."
+      },
+      "source": "НЭР раздаточный материал 15.png; Шаги.jpg"
+    },
+    {
+      "id": 18,
+      "title": {
+        "ru": "Мастерство и ЗАБОТА",
+        "en": "Mastery and PLEASE"
+      },
+      "practice": {
+        "ru": "Выбери задачу, которая выполнима сегодня, и проверь базовые потребности: отдых, еда, вода, комфорт. Сложность подбирай по ресурсу.",
+        "en": "Choose a manageable task and check basic needs: rest, food, water, comfort. Match difficulty to your energy."
+      },
+      "lowEnergy": {
+        "ru": "Позаботься об одной базовой потребности.",
+        "en": "Meet one basic need."
+      },
+      "source": "1.навык мастерство.pdf; 2.забота.pdf"
+    },
+    {
+      "id": 19,
+      "title": {
+        "ru": "Заблаговременная подготовка",
+        "en": "Cope ahead"
+      },
+      "practice": {
+        "ru": "Представь одну предстоящую сложную ситуацию. Запиши, что может помочь, и одну фразу или действие, которое сможешь использовать.",
+        "en": "Picture an upcoming challenge. Note what might help and one phrase or action you could use."
+      },
+      "lowEnergy": {
+        "ru": "Выбери один запасной вариант.",
+        "en": "Choose one backup option."
+      },
+      "source": "РЭМ - Материал 14 (ABC PLEASE).docx"
+    },
+    {
+      "id": 20,
+      "title": {
+        "ru": "Решение проблемы",
+        "en": "Problem solving"
+      },
+      "practice": {
+        "ru": "Опиши решаемую проблему одним предложением, выбери цель, придумай два варианта и один маленький первый шаг.",
+        "en": "Describe a solvable problem in one sentence, choose a goal, brainstorm two options, and choose a first small step."
+      },
+      "lowEnergy": {
+        "ru": "Назови один следующий шаг.",
+        "en": "Name one next step."
+      },
+      "source": "Фото к тренингу 16 (27.01.2026)"
+    },
+    {
+      "id": 21,
+      "title": {
+        "ru": "Осознанность к эмоциям",
+        "en": "Mindfulness of current emotions"
+      },
+      "practice": {
+        "ru": "Заметь эмоцию и ощущения, не оценивая их и не требуя немедленно изменить. Если слишком тяжело, выбери комфорт и паузу.",
+        "en": "Notice an emotion and sensations without judging or demanding immediate change. If it is too much, choose comfort and a pause."
+      },
+      "lowEnergy": {
+        "ru": "Назови состояние одним словом.",
+        "en": "Name your state in one word."
+      },
+      "source": "5. ОСО к эмоции (бланк)РЛ_ЭР15.pdf"
+    },
+    {
+      "id": 22,
+      "title": {
+        "ru": "ПРОСИ ТАК и приоритеты",
+        "en": "DEAR MAN and priorities"
+      },
+      "practice": {
+        "ru": "Выбери маленькую просьбу. Опиши факт, своё чувство или потребность и конкретную просьбу. Реши, что важнее: результат, отношения или самоуважение.",
+        "en": "Choose a small request. Describe the fact, your feeling or need, and a specific request. Decide what matters most: outcome, relationship, or self-respect."
+      },
+      "lowEnergy": {
+        "ru": "Сформулируй просьбу одним предложением.",
+        "en": "Write a one-sentence request."
+      },
+      "source": "2. ПОПРОСИ.pdf; 4. Цели в ситуациях межл.общ.РМ_МЭ4.pdf"
+    },
+    {
+      "id": 23,
+      "title": {
+        "ru": "ДРУГ и валидация",
+        "en": "GIVE and validation"
+      },
+      "practice": {
+        "ru": "Вспомни свой или чужой недавний опыт. Назови, что в этом переживании понятно, не соглашаясь автоматически со всеми выводами.",
+        "en": "Recall your own or someone else’s experience. Name what makes sense about the feeling without automatically agreeing with every conclusion."
+      },
+      "lowEnergy": {
+        "ru": "Скажи: «Моё переживание имеет значение».",
+        "en": "Say: “My experience matters.”"
+      },
+      "source": "1. МЭ6 ДРУГ (акроним).pdf; 2.МЭ17 Валидация.pdf"
+    },
+    {
+      "id": 24,
+      "title": {
+        "ru": "ЧЕСТЬ и границы",
+        "en": "FAST and boundaries"
+      },
+      "practice": {
+        "ru": "Вспомни безопасную просьбу, на которую не хочется соглашаться. Придумай честный, короткий отказ, сохраняя уважение к себе. Не обязана объяснять всё.",
+        "en": "Recall a safe request you do not want to accept. Draft a brief, honest refusal that respects you. You do not have to explain everything."
+      },
+      "lowEnergy": {
+        "ru": "Напиши одну фразу отказа.",
+        "en": "Write one refusal phrase."
+      },
+      "source": "ЧЕСТЬ.pdf; РМ_МЭ8 Оценка вариантов.pdf"
+    },
+    {
+      "id": 25,
+      "title": {
+        "ru": "Ассертивность и переговоры",
+        "en": "Assertiveness and negotiation"
+      },
+      "practice": {
+        "ru": "Выбери небольшой конфликт интересов. Назови обе потребности и предложи один взаимоприемлемый вариант, не уступая необходимым границам.",
+        "en": "Choose a small conflict of interests. Name both needs, then propose one workable option without abandoning necessary boundaries."
+      },
+      "lowEnergy": {
+        "ru": "Назови свою потребность.",
+        "en": "Name your own need."
+      },
+      "source": "ассертивность.docx; Умение вести переговоры.docx"
+    },
+    {
+      "id": 26,
+      "title": {
+        "ru": "Осознанность в отношениях",
+        "en": "Mindfulness in relationships"
+      },
+      "practice": {
+        "ru": "Подумай об одном важном отношении. Что в нём работает, что требует изменений и какое безопасное действие согласуется с твоими ценностями?",
+        "en": "Think about one important relationship. What works, what needs change, and what safe action aligns with your values?"
+      },
+      "lowEnergy": {
+        "ru": "Назови одну важную для тебя границу.",
+        "en": "Name one boundary that matters to you."
+      },
+      "source": "4_Осознанность_по_отношению_к_другим.pdf; 6. Завершение отн.pdf"
+    }
+  ]
+}
