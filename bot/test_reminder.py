@@ -2,7 +2,7 @@ import datetime as dt
 import json
 import unittest
 from unittest.mock import patch, MagicMock
-from send_reminder import compose, diary_url, load_curriculum, practice_for_date, telegram_call
+from send_reminder import compose, diary_url, load_curriculum, practice_for_date, telegram_call, public_source_for_date, PUBLIC_SOURCES
 
 class TestReminder(unittest.TestCase):
     def setUp(self):
@@ -22,6 +22,23 @@ class TestReminder(unittest.TestCase):
                 self.assertIn(item["lowEnergy"][lang], result["text"])
                 self.assertLess(len(result["text"]), 4096)
                 self.assertNotIn("reply_markup", result)
+
+    def test_public_sources_complete_and_rotating(self):
+        catalog = json.loads(PUBLIC_SOURCES.read_text(encoding="utf-8"))
+        self.assertEqual(set(catalog), {str(item["id"]) for item in self.data["items"]})
+        for i, item in enumerate(self.data["items"]):
+            current = self.start + dt.timedelta(days=i)
+            next_cycle = current + dt.timedelta(days=len(self.data["items"]))
+            first = public_source_for_date(current, item["id"])
+            second = public_source_for_date(next_cycle, item["id"])
+            self.assertNotEqual(first["url"], second["url"])
+            self.assertTrue(first["url"].startswith("https://"))
+            for lang in ("ru", "en"):
+                result = compose(current, item, lang)
+                self.assertIn(first["title"][lang], result["text"])
+                self.assertIn(first["url"], result["text"])
+                self.assertNotIn(second["url"], result["text"])
+                self.assertLess(len(result["text"]), 4096)
 
     def test_link(self):
         self.assertEqual(diary_url("https://example.org/?foo=1&date=old", self.start), "https://example.org/?foo=1&date=2026-12-31")
