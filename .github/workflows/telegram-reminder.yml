@@ -1,0 +1,35 @@
+name: Daily practice reminder
+on:
+  schedule:
+    # 07:07 UTC = 10:07 Moscow; offset from the top of the hour reduces congestion.
+    - cron: '7 7 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  remind:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      # The original repository has an unconfigured gitlink (aesthetic-themes).
+      # Retrieve the exact revision without trying to initialize submodules.
+      - name: Fetch source archive
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          curl --fail --silent --show-error --retry 3 --location --header "Authorization: Bearer ${GH_TOKEN}" --header "Accept: application/vnd.github+json" "https://api.github.com/repos/${GITHUB_REPOSITORY}/tarball/${GITHUB_SHA}" --output "${RUNNER_TEMP}/dbt-source.tar.gz"
+          tar -xzf "${RUNNER_TEMP}/dbt-source.tar.gz" --strip-components=1
+      - name: Send private reminder
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          DBT_APP_URL: ${{ vars.DBT_APP_URL }}
+          DBT_MATERIALS_URL: ${{ secrets.DBT_MATERIALS_URL }}
+          DBT_LANGUAGE: ${{ vars.DBT_LANGUAGE }}
+        run: |
+          if [ -z "$TELEGRAM_BOT_TOKEN" ] || [ -z "$TELEGRAM_CHAT_ID" ]; then
+            echo "Telegram is not configured. Connect the private chat first."
+            if [ "$GITHUB_EVENT_NAME" = "workflow_dispatch" ]; then exit 1; fi
+            exit 0
+          fi
+          python3 bot/send_reminder.py
