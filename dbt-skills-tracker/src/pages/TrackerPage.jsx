@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import { Card } from '../components/Card.jsx'
+import { DailyPractice } from '../components/DailyPractice.jsx'
 import { DayLevelPicker } from '../components/DayLevelPicker.jsx'
 import { SkillChipsByModule } from '../components/SkillChipsByModule.jsx'
 import { SkillListDetailed } from '../components/SkillListDetailed.jsx'
@@ -66,6 +67,7 @@ export function TrackerPage() {
         </p>
       ) : (
         <>
+          <DailyPractice date={date} />
           <Card title={t('tracker_day_level')}>
             <DayLevelPicker value={entry.dayLevel} onChange={setDayLevel} />
           </Card>
