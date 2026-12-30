@@ -13,6 +13,7 @@ from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parents[1]
 CURRICULUM = ROOT / "dbt-skills-tracker/src/data/dailyPractice.json"
+PUBLIC_SOURCES = ROOT / "bot/public_sources.json"
 
 def load_curriculum():
     return json.loads(CURRICULUM.read_text(encoding="utf-8"))
@@ -38,6 +39,15 @@ def diary_url(value, day):
     query.append(("date", day.isoformat()))
     return urllib.parse.urlunsplit(parsed._replace(query=urllib.parse.urlencode(query)))
 
+def public_source_for_date(day, practice_id):
+    catalog = json.loads(PUBLIC_SOURCES.read_text(encoding="utf-8"))
+    options = catalog.get(str(practice_id), [])
+    if not options:
+        return None
+    curriculum = load_curriculum()
+    cycle = (day - dt.date.fromisoformat(curriculum["cycleStart"])).days // len(curriculum["items"])
+    return options[cycle % len(options)]
+
 def compose(day, item, lang="ru", app_url=None, materials_url=None):
     if lang not in ("ru", "en"):
         raise ValueError("Language must be ru or en.")
@@ -53,6 +63,10 @@ def compose(day, item, lang="ru", app_url=None, materials_url=None):
                  "You can record the skill in your diary. No need to catch up on missed days."]
     if materials_url:
         lines += ["", ("Материалы: " if lang == "ru" else "Materials: ") + https_link(materials_url)]
+    extra = public_source_for_date(day, item["id"])
+    if extra:
+        header = "Дополнительно, если хочется (не обязательно):" if lang == "ru" else "Optional further reading:"
+        lines += ["", header, f'{extra["title"][lang]} — {extra["provider"]} ({extra["language"].upper()})', https_link(extra["url"])]
     result = {"text": "\n".join(lines), "link_preview_options": {"is_disabled": True}}
     link = diary_url(app_url, day)
     if link:
