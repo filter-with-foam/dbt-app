@@ -26,4 +26,10 @@ jobs:
           DBT_APP_URL: ${{ vars.DBT_APP_URL }}
           DBT_MATERIALS_URL: ${{ secrets.DBT_MATERIALS_URL }}
           DBT_LANGUAGE: ${{ vars.DBT_LANGUAGE }}
-        run: python3 bot/send_reminder.py
+        run: |
+          if [ -z "$TELEGRAM_BOT_TOKEN" ] || [ -z "$TELEGRAM_CHAT_ID" ]; then
+            echo "Telegram is not configured. Connect the private chat first."
+            if [ "$GITHUB_EVENT_NAME" = "workflow_dispatch" ]; then exit 1; fi
+            exit 0
+          fi
+          python3 bot/send_reminder.py
